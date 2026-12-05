@@ -1,0 +1,1775 @@
+{
+  "format": 1,
+  "license": "Datos © OpenStreetMap contributors, ODbL 1.0",
+  "cities": [
+    {
+      "id": "albacete",
+      "name": "Albacete",
+      "ine": "02003",
+      "region": "europe/spain/castilla-la-mancha",
+      "file": "albacete.sqlite.gz",
+      "size": 758435,
+      "sqlite_size": 1634304,
+      "sha256": "c5ce79ba7308fbf54b049292673654ddbb82ce4d7b257800cac2832116167f6c",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:31:04Z",
+      "bbox": [
+        -2.180389,
+        38.672175,
+        -1.622793,
+        39.186263
+      ],
+      "center": [
+        -1.86579,
+        38.990065
+      ],
+      "km": 791.5,
+      "segments": 6292,
+      "districts": 5,
+      "neighbourhoods": 0,
+      "population_osm": 175068,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/albacete.sqlite.gz"
+    },
+    {
+      "id": "alcala-de-henares",
+      "name": "Alcalá de Henares",
+      "ine": "28005",
+      "region": "europe/spain/madrid",
+      "file": "alcala-de-henares.sqlite.gz",
+      "size": 605800,
+      "sqlite_size": 1376256,
+      "sha256": "cf3631420d8a070eca8ad8f732776c75dce29eb137f60e45cd86a8468556f32f",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:18Z",
+      "bbox": [
+        -3.447398,
+        40.445894,
+        -3.283775,
+        40.5451
+      ],
+      "center": [
+        -3.366732,
+        40.490097
+      ],
+      "km": 340.9,
+      "segments": 5020,
+      "districts": 5,
+      "neighbourhoods": 0,
+      "population_osm": 202549,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/alcala-de-henares.sqlite.gz"
+    },
+    {
+      "id": "alcobendas",
+      "name": "Alcobendas",
+      "ine": "28006",
+      "region": "europe/spain/madrid",
+      "file": "alcobendas.sqlite.gz",
+      "size": 406528,
+      "sqlite_size": 913408,
+      "sha256": "edcd7758b738c930aa0fdb4c00db6f209a55b8bd1850f50ff2a16b6630b7856e",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:19Z",
+      "bbox": [
+        -3.700917,
+        40.501178,
+        -3.5495,
+        40.588814
+      ],
+      "center": [
+        -3.641186,
+        40.536513
+      ],
+      "km": 231.9,
+      "segments": 3571,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 123222,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/alcobendas.sqlite.gz"
+    },
+    {
+      "id": "alcorcon",
+      "name": "Alcorcón",
+      "ine": "28007",
+      "region": "europe/spain/madrid",
+      "file": "alcorcon.sqlite.gz",
+      "size": 423497,
+      "sqlite_size": 974848,
+      "sha256": "429b4365886771f6dbaae3125873bc89e135459bda092bb0c793f4a1f62e6499",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:21Z",
+      "bbox": [
+        -3.878787,
+        40.323937,
+        -3.787899,
+        40.403098
+      ],
+      "center": [
+        -3.829269,
+        40.346269
+      ],
+      "km": 217.7,
+      "segments": 3441,
+      "districts": 3,
+      "neighbourhoods": 0,
+      "population_osm": 176806,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/alcorcon.sqlite.gz"
+    },
+    {
+      "id": "algeciras",
+      "name": "Algeciras",
+      "ine": "11004",
+      "region": "europe/spain/andalucia",
+      "file": "algeciras.sqlite.gz",
+      "size": 633056,
+      "sqlite_size": 1413120,
+      "sha256": "02334ee907e9c511e8cd6823706c257ad121d1b5b4f2aa2b2b85fdea475bfaca",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:46Z",
+      "bbox": [
+        -5.551103,
+        36.050202,
+        -5.4223,
+        36.175491
+      ],
+      "center": [
+        -5.45363,
+        36.129058
+      ],
+      "km": 393.1,
+      "segments": 5706,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 126500,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/algeciras.sqlite.gz"
+    },
+    {
+      "id": "alicante",
+      "name": "Alicante/Alacant",
+      "ine": "03014",
+      "region": "europe/spain/valencia",
+      "file": "alicante.sqlite.gz",
+      "size": 1263969,
+      "sqlite_size": 2768896,
+      "sha256": "75544c75412db4be5868cc10e3a8fbe3cee5c4213724ccf20b60cf1c98dd89b3",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:26Z",
+      "bbox": [
+        -0.656695,
+        38.160466,
+        -0.375087,
+        38.537066
+      ],
+      "center": [
+        -0.49435,
+        38.361111
+      ],
+      "km": 936.9,
+      "segments": 10879,
+      "districts": 0,
+      "neighbourhoods": 10,
+      "population_osm": 365586,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/alicante.sqlite.gz"
+    },
+    {
+      "id": "almeria",
+      "name": "Almería",
+      "ine": "04013",
+      "region": "europe/spain/andalucia",
+      "file": "almeria.sqlite.gz",
+      "size": 991285,
+      "sqlite_size": 2248704,
+      "sha256": "c9f24c7e95c07b124bc88157942edbd7d05445ee05cee9ed0fad1422d665c0b7",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:53Z",
+      "bbox": [
+        -3.037214,
+        35.93764,
+        -2.202202,
+        37.000012
+      ],
+      "center": [
+        -2.442638,
+        36.844179
+      ],
+      "km": 632.5,
+      "segments": 9427,
+      "districts": 0,
+      "neighbourhoods": 2,
+      "population_osm": 204772,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/almeria.sqlite.gz"
+    },
+    {
+      "id": "badajoz",
+      "name": "Badajoz",
+      "ine": "06015",
+      "region": "europe/spain/extremadura",
+      "file": "badajoz.sqlite.gz",
+      "size": 844608,
+      "sqlite_size": 1933312,
+      "sha256": "31610aa9743a5022fbc4edf4610adbe9e0727047b1101b91d87f325fd2e188aa",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:31:51Z",
+      "bbox": [
+        -7.159295,
+        38.55485,
+        -6.559563,
+        39.194041
+      ],
+      "center": [
+        -6.966593,
+        38.880245
+      ],
+      "km": 817.9,
+      "segments": 7777,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 150870,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/badajoz.sqlite.gz"
+    },
+    {
+      "id": "badalona",
+      "name": "Badalona",
+      "ine": "08015",
+      "region": "europe/spain/cataluna",
+      "file": "badalona.sqlite.gz",
+      "size": 472076,
+      "sqlite_size": 1130496,
+      "sha256": "75c857c68d061fced0647baef2f42f04b42aa0485eac463eb30d759441ca50b5",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:08Z",
+      "bbox": [
+        2.211051,
+        41.426162,
+        2.269978,
+        41.492917
+      ],
+      "center": [
+        2.23692,
+        41.45268
+      ],
+      "km": 246.8,
+      "segments": 3691,
+      "districts": 6,
+      "neighbourhoods": 34,
+      "population_osm": 230642,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/badalona.sqlite.gz"
+    },
+    {
+      "id": "barakaldo",
+      "name": "Barakaldo",
+      "ine": "48013",
+      "region": "europe/spain/pais-vasco",
+      "file": "barakaldo.sqlite.gz",
+      "size": 274296,
+      "sqlite_size": 614400,
+      "sha256": "329a1f01a3408057fada8635cfc4ef2b546687ee3d8dad1fe2f4e2296f56b3db",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:25Z",
+      "bbox": [
+        -3.049062,
+        43.237877,
+        -2.970565,
+        43.305235
+      ],
+      "center": [
+        -2.990081,
+        43.289721
+      ],
+      "km": 148.5,
+      "segments": 2263,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 103084,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/barakaldo.sqlite.gz"
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "ine": "08019",
+      "region": "europe/spain/cataluna",
+      "file": "barcelona.sqlite.gz",
+      "size": 2502058,
+      "sqlite_size": 5365760,
+      "sha256": "3a0bda464a747f9b8594bc1c471931aeffcf853accb9622cfdb226d1c7541ce1",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:04Z",
+      "bbox": [
+        2.052498,
+        41.317035,
+        2.228356,
+        41.467914
+      ],
+      "center": [
+        2.161172,
+        41.40283
+      ],
+      "km": 1251.0,
+      "segments": 18508,
+      "districts": 10,
+      "neighbourhoods": 73,
+      "population_osm": 1713247,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/barcelona.sqlite.gz"
+    },
+    {
+      "id": "bilbao",
+      "name": "Bilbao",
+      "ine": "48020",
+      "region": "europe/spain/pais-vasco",
+      "file": "bilbao.sqlite.gz",
+      "size": 649215,
+      "sqlite_size": 1392640,
+      "sha256": "b4912d8663ec78cb73d86b10d03f4d2d276cfb25acd27674d0f98016db2a23f0",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:22Z",
+      "bbox": [
+        -2.985981,
+        43.213718,
+        -2.880264,
+        43.290132
+      ],
+      "center": [
+        -2.932382,
+        43.259837
+      ],
+      "km": 342.5,
+      "segments": 4617,
+      "districts": 8,
+      "neighbourhoods": 25,
+      "population_osm": 350975,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/bilbao.sqlite.gz"
+    },
+    {
+      "id": "burgos",
+      "name": "Burgos",
+      "ine": "09059",
+      "region": "europe/spain/castilla-y-leon",
+      "file": "burgos.sqlite.gz",
+      "size": 963273,
+      "sqlite_size": 2019328,
+      "sha256": "6bf75d587d644fd0991a0339ff17878d480179d7b68ebd1ac2d9482f2f29a296",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:32:51Z",
+      "bbox": [
+        -3.794372,
+        42.285275,
+        -3.585338,
+        42.404284
+      ],
+      "center": [
+        -3.689985,
+        42.34894
+      ],
+      "km": 440.9,
+      "segments": 7536,
+      "districts": 5,
+      "neighbourhoods": 0,
+      "population_osm": 178370,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/burgos.sqlite.gz"
+    },
+    {
+      "id": "cadiz",
+      "name": "Cádiz",
+      "ine": "11012",
+      "region": "europe/spain/andalucia",
+      "file": "cadiz.sqlite.gz",
+      "size": 241105,
+      "sqlite_size": 589824,
+      "sha256": "32aa95b81b07be215946937b5498fd3fce665ae322cfb97abc101d0ae8c15dc7",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:54Z",
+      "bbox": [
+        -6.317563,
+        36.443993,
+        -6.225061,
+        36.545459
+      ],
+      "center": [
+        -6.27752,
+        36.515279
+      ],
+      "km": 125.4,
+      "segments": 2139,
+      "districts": 1,
+      "neighbourhoods": 0,
+      "population_osm": 110123,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/cadiz.sqlite.gz"
+    },
+    {
+      "id": "cartagena",
+      "name": "Cartagena",
+      "ine": "30016",
+      "region": "europe/spain/murcia",
+      "file": "cartagena.sqlite.gz",
+      "size": 2350837,
+      "sqlite_size": 5292032,
+      "sha256": "fd8a295ad11d00d36089d1b0e13694dab130263c60ff4e2a43855fe1368011ad",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:33:11Z",
+      "bbox": [
+        -1.226148,
+        37.53386,
+        -0.64793,
+        37.730879
+      ],
+      "center": [
+        -0.987108,
+        37.631513
+      ],
+      "km": 1404.7,
+      "segments": 18543,
+      "districts": 24,
+      "neighbourhoods": 158,
+      "population_osm": 220400,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/cartagena.sqlite.gz"
+    },
+    {
+      "id": "castellon-de-la-plana",
+      "name": "Castellón de la Plana/Castelló de la Plana",
+      "ine": "12040",
+      "region": "europe/spain/valencia",
+      "file": "castellon-de-la-plana.sqlite.gz",
+      "size": 897618,
+      "sqlite_size": 2002944,
+      "sha256": "a3053e2653a820504802983250ba4dd7ababcaf05c9f8260c6e41d1ed0ca1945",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:29Z",
+      "bbox": [
+        -0.164407,
+        39.850294,
+        0.690317,
+        40.064413
+      ],
+      "center": [
+        -0.042277,
+        39.987173
+      ],
+      "km": 679.3,
+      "segments": 8297,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 183709,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/castellon-de-la-plana.sqlite.gz"
+    },
+    {
+      "id": "cordoba",
+      "name": "Córdoba",
+      "ine": "14021",
+      "region": "europe/spain/andalucia",
+      "file": "cordoba.sqlite.gz",
+      "size": 1450145,
+      "sqlite_size": 3203072,
+      "sha256": "40c7cfc2227f86194bfd80cb7e77c9f9e2c13d1d90d983862f74a339703ed9c7",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:56Z",
+      "bbox": [
+        -4.998599,
+        37.665823,
+        -4.351428,
+        38.031517
+      ],
+      "center": [
+        -4.784836,
+        37.8885
+      ],
+      "km": 1355.4,
+      "segments": 11761,
+      "districts": 8,
+      "neighbourhoods": 70,
+      "population_osm": 324159,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/cordoba.sqlite.gz"
+    },
+    {
+      "id": "donostia-san-sebastian",
+      "name": "Donostia/San Sebastián",
+      "ine": "20069",
+      "region": "europe/spain/pais-vasco",
+      "file": "donostia-san-sebastian.sqlite.gz",
+      "size": 794974,
+      "sqlite_size": 1822720,
+      "sha256": "f46bc04af89a3933e415789634e8af4900c83df05d605b0a7a04ca037e6b8ec0",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:28Z",
+      "bbox": [
+        -2.086808,
+        43.217837,
+        -1.887884,
+        43.338159
+      ],
+      "center": [
+        -1.97669,
+        43.308962
+      ],
+      "km": 395.6,
+      "segments": 4992,
+      "districts": 5,
+      "neighbourhoods": 107,
+      "population_osm": 189507,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/donostia-san-sebastian.sqlite.gz"
+    },
+    {
+      "id": "dos-hermanas",
+      "name": "Dos Hermanas",
+      "ine": "41038",
+      "region": "europe/spain/andalucia",
+      "file": "dos-hermanas.sqlite.gz",
+      "size": 644255,
+      "sqlite_size": 1466368,
+      "sha256": "de313fb401132b8d57629cef31d5b4eac8e4b95460765f2ec713ca355b2b5122",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:59Z",
+      "bbox": [
+        -6.062016,
+        37.150085,
+        -5.883242,
+        37.362076
+      ],
+      "center": [
+        -5.929886,
+        37.289084
+      ],
+      "km": 507.1,
+      "segments": 6081,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 142463,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/dos-hermanas.sqlite.gz"
+    },
+    {
+      "id": "elche",
+      "name": "Elche/Elx",
+      "ine": "03065",
+      "region": "europe/spain/valencia",
+      "file": "elche.sqlite.gz",
+      "size": 1332338,
+      "sqlite_size": 2859008,
+      "sha256": "70e17407fbf5bd67d53af8f0d21c60a624b53213d8923085aba04d02a25811e1",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:32Z",
+      "bbox": [
+        -0.781984,
+        38.127912,
+        -0.510184,
+        38.344796
+      ],
+      "center": [
+        -0.683882,
+        38.262059
+      ],
+      "km": 1413.8,
+      "segments": 11938,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 245575,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/elche.sqlite.gz"
+    },
+    {
+      "id": "fuenlabrada",
+      "name": "Fuenlabrada",
+      "ine": "28058",
+      "region": "europe/spain/madrid",
+      "file": "fuenlabrada.sqlite.gz",
+      "size": 482412,
+      "sqlite_size": 1089536,
+      "sha256": "9b88f27bd46a37e40bb9546275d9766d9edd6a510023debf7fd5614819467c18",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:22Z",
+      "bbox": [
+        -3.844042,
+        40.249586,
+        -3.7393,
+        40.32774
+      ],
+      "center": [
+        -3.80011,
+        40.28623
+      ],
+      "km": 275.2,
+      "segments": 3883,
+      "districts": 6,
+      "neighbourhoods": 0,
+      "population_osm": 189814,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/fuenlabrada.sqlite.gz"
+    },
+    {
+      "id": "getafe",
+      "name": "Getafe",
+      "ine": "28065",
+      "region": "europe/spain/madrid",
+      "file": "getafe.sqlite.gz",
+      "size": 595557,
+      "sqlite_size": 1310720,
+      "sha256": "f03ce1a4d80de320c99c700832151fc671580390255d950583e73470d11dff08",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:24Z",
+      "bbox": [
+        -3.761737,
+        40.266361,
+        -3.570059,
+        40.334695
+      ],
+      "center": [
+        -3.728704,
+        40.306924
+      ],
+      "km": 358.9,
+      "segments": 4773,
+      "districts": 8,
+      "neighbourhoods": 23,
+      "population_osm": 195628,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/getafe.sqlite.gz"
+    },
+    {
+      "id": "gijon",
+      "name": "Gijón",
+      "ine": "33024",
+      "region": "europe/spain/asturias",
+      "file": "gijon.sqlite.gz",
+      "size": 1190259,
+      "sqlite_size": 2625536,
+      "sha256": "d4bb00523871b17df89038d8b483dfe0648c2ef90e6b56cf11f51410f5e232d2",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:30:49Z",
+      "bbox": [
+        -5.821322,
+        43.441509,
+        -5.562876,
+        43.586768
+      ],
+      "center": [
+        -5.668518,
+        43.527093
+      ],
+      "km": 867.1,
+      "segments": 8618,
+      "districts": 22,
+      "neighbourhoods": 27,
+      "population_osm": 271259,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/gijon.sqlite.gz"
+    },
+    {
+      "id": "girona",
+      "name": "Girona",
+      "ine": "17079",
+      "region": "europe/spain/cataluna",
+      "file": "girona.sqlite.gz",
+      "size": 505769,
+      "sqlite_size": 1097728,
+      "sha256": "c6764f492a7a77201d7e40491932bb30b12be2430f5e5141559ee1bd50dfa766",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:10Z",
+      "bbox": [
+        2.7831,
+        41.939244,
+        2.898239,
+        42.029727
+      ],
+      "center": [
+        2.817857,
+        41.977181
+      ],
+      "km": 267.0,
+      "segments": 3864,
+      "districts": 0,
+      "neighbourhoods": 23,
+      "population_osm": 108352,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/girona.sqlite.gz"
+    },
+    {
+      "id": "granada",
+      "name": "Granada",
+      "ine": "18087",
+      "region": "europe/spain/andalucia",
+      "file": "granada.sqlite.gz",
+      "size": 1111271,
+      "sqlite_size": 2506752,
+      "sha256": "52db5d3b378dbd4fd7668f124af7e4a9596b17c80d672288f2a4ce60d9c21d52",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:07Z",
+      "bbox": [
+        -3.700362,
+        37.136703,
+        -3.496324,
+        37.225017
+      ],
+      "center": [
+        -3.603762,
+        37.182102
+      ],
+      "km": 483.9,
+      "segments": 8517,
+      "districts": 8,
+      "neighbourhoods": 32,
+      "population_osm": 235294,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/granada.sqlite.gz"
+    },
+    {
+      "id": "huelva",
+      "name": "Huelva",
+      "ine": "21041",
+      "region": "europe/spain/andalucia",
+      "file": "huelva.sqlite.gz",
+      "size": 415735,
+      "sqlite_size": 966656,
+      "sha256": "bac955db84ff945ca44a0647720761dbc674e2368aa7ea1b454d60436c0a5c16",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:09Z",
+      "bbox": [
+        -7.00558,
+        37.107888,
+        -6.832106,
+        37.367286
+      ],
+      "center": [
+        -6.937522,
+        37.265208
+      ],
+      "km": 282.7,
+      "segments": 3798,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 143774,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/huelva.sqlite.gz"
+    },
+    {
+      "id": "jaen",
+      "name": "Jaén",
+      "ine": "23050",
+      "region": "europe/spain/andalucia",
+      "file": "jaen.sqlite.gz",
+      "size": 476990,
+      "sqlite_size": 1073152,
+      "sha256": "dc781e3a6146aa28e5412efdfc207190c512176d88842e0ecd97c43e8cdd003f",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:10Z",
+      "bbox": [
+        -3.873118,
+        37.628112,
+        -3.611497,
+        37.954147
+      ],
+      "center": [
+        -3.78713,
+        37.778511
+      ],
+      "km": 399.7,
+      "segments": 4154,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 112119,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/jaen.sqlite.gz"
+    },
+    {
+      "id": "jerez-de-la-frontera",
+      "name": "Jerez de la Frontera",
+      "ine": "11020",
+      "region": "europe/spain/andalucia",
+      "file": "jerez-de-la-frontera.sqlite.gz",
+      "size": 1118330,
+      "sqlite_size": 2478080,
+      "sha256": "d062113601ba80a1ed46fdada1a91019457e1062c6018c22b855705b89dc0e75",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:14Z",
+      "bbox": [
+        -6.306122,
+        36.51621,
+        -5.45579,
+        36.86379
+      ],
+      "center": [
+        -6.113918,
+        36.686744
+      ],
+      "km": 998.5,
+      "segments": 10104,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 215025,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/jerez-de-la-frontera.sqlite.gz"
+    },
+    {
+      "id": "las-palmas-de-gran-canaria",
+      "name": "Las Palmas de Gran Canaria",
+      "ine": "35016",
+      "region": "africa/canary-islands",
+      "file": "las-palmas-de-gran-canaria.sqlite.gz",
+      "size": 1101768,
+      "sqlite_size": 2396160,
+      "sha256": "b0eabe0b0655e0d00afa55de7c3a0b8fdcb6c8e9cdd89ed797e03fef03f39daf",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:31:15Z",
+      "bbox": [
+        -15.527249,
+        28.024433,
+        -15.394899,
+        28.181426
+      ],
+      "center": [
+        -15.43704,
+        28.104491
+      ],
+      "km": 784.0,
+      "segments": 9289,
+      "districts": 13,
+      "neighbourhoods": 0,
+      "population_osm": 384023,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/las-palmas-de-gran-canaria.sqlite.gz"
+    },
+    {
+      "id": "leganes",
+      "name": "Leganés",
+      "ine": "28074",
+      "region": "europe/spain/madrid",
+      "file": "leganes.sqlite.gz",
+      "size": 546847,
+      "sqlite_size": 1191936,
+      "sha256": "723fb30be508a046351f108ccd7a39eb6325c07cba4049943775b548d8e41d61",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:26Z",
+      "bbox": [
+        -3.818441,
+        40.292494,
+        -3.720891,
+        40.365548
+      ],
+      "center": [
+        -3.769803,
+        40.333621
+      ],
+      "km": 298.6,
+      "segments": 4388,
+      "districts": 3,
+      "neighbourhoods": 1,
+      "population_osm": 195946,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/leganes.sqlite.gz"
+    },
+    {
+      "id": "leon",
+      "name": "León",
+      "ine": "24089",
+      "region": "europe/spain/castilla-y-leon",
+      "file": "leon.sqlite.gz",
+      "size": 545721,
+      "sqlite_size": 1249280,
+      "sha256": "e93f617198fd6008554d1237bfb28351992d37bf1c0e03e7574b3b1536857ba0",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:32:53Z",
+      "bbox": [
+        -5.630803,
+        42.546934,
+        -5.53378,
+        42.640353
+      ],
+      "center": [
+        -5.573493,
+        42.598431
+      ],
+      "km": 267.4,
+      "segments": 4466,
+      "districts": 26,
+      "neighbourhoods": 0,
+      "population_osm": 124091,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/leon.sqlite.gz"
+    },
+    {
+      "id": "lhospitalet-de-llobregat",
+      "name": "L'Hospitalet de Llobregat",
+      "ine": "08101",
+      "region": "europe/spain/cataluna",
+      "file": "lhospitalet-de-llobregat.sqlite.gz",
+      "size": 426795,
+      "sqlite_size": 991232,
+      "sha256": "ee4868119a55a5c045dc69cbcc9659e8158adfb1631366885ca63888e97d7ec9",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:13Z",
+      "bbox": [
+        2.08643,
+        41.335145,
+        2.138987,
+        41.380291
+      ],
+      "center": [
+        2.113458,
+        41.363395
+      ],
+      "km": 175.2,
+      "segments": 3184,
+      "districts": 6,
+      "neighbourhoods": 13,
+      "population_osm": 292161,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/lhospitalet-de-llobregat.sqlite.gz"
+    },
+    {
+      "id": "lleida",
+      "name": "Lleida",
+      "ine": "25120",
+      "region": "europe/spain/cataluna",
+      "file": "lleida.sqlite.gz",
+      "size": 701236,
+      "sqlite_size": 1478656,
+      "sha256": "295a52a80f343a7830e02b5ce511afa3fb9bba7599383ee729685fbc93abc1e3",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:15Z",
+      "bbox": [
+        0.363596,
+        41.510348,
+        0.741977,
+        41.739567
+      ],
+      "center": [
+        0.627603,
+        41.618927
+      ],
+      "km": 532.6,
+      "segments": 5706,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 147369,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/lleida.sqlite.gz"
+    },
+    {
+      "id": "logrono",
+      "name": "Logroño",
+      "ine": "26089",
+      "region": "europe/spain/la-rioja",
+      "file": "logrono.sqlite.gz",
+      "size": 424961,
+      "sqlite_size": 909312,
+      "sha256": "fbe0efeaf36214a5a0e7dbe140bf7b48beb15addfbff3440906d805054f9072a",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:32:26Z",
+      "bbox": [
+        -2.542273,
+        42.428846,
+        -2.341968,
+        42.519916
+      ],
+      "center": [
+        -2.44481,
+        42.460429
+      ],
+      "km": 241.4,
+      "segments": 3517,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 151681,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/logrono.sqlite.gz"
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "ine": "28079",
+      "region": "europe/spain/madrid",
+      "file": "madrid.sqlite.gz",
+      "size": 7035875,
+      "sqlite_size": 15015936,
+      "sha256": "d7a7f9054eb3dafe123fb1077474d154471e8b75d902fc769a85e2079da305a2",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:12Z",
+      "bbox": [
+        -3.888954,
+        40.311977,
+        -3.518326,
+        40.643729
+      ],
+      "center": [
+        -3.680354,
+        40.427008
+      ],
+      "km": 3508.1,
+      "segments": 52021,
+      "districts": 21,
+      "neighbourhoods": 131,
+      "population_osm": 3477497,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/madrid.sqlite.gz"
+    },
+    {
+      "id": "malaga",
+      "name": "Málaga",
+      "ine": "29067",
+      "region": "europe/spain/andalucia",
+      "file": "malaga.sqlite.gz",
+      "size": 2552308,
+      "sqlite_size": 5591040,
+      "sha256": "7fceb3b9440e3081b5e021b436de8cf9eea147d3c64492bedfd86960ec2562bb",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:25Z",
+      "bbox": [
+        -4.587889,
+        36.635662,
+        -4.26049,
+        36.894041
+      ],
+      "center": [
+        -4.450472,
+        36.721351
+      ],
+      "km": 1354.8,
+      "segments": 18650,
+      "districts": 13,
+      "neighbourhoods": 352,
+      "population_osm": 597173,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/malaga.sqlite.gz"
+    },
+    {
+      "id": "marbella",
+      "name": "Marbella",
+      "ine": "29069",
+      "region": "europe/spain/andalucia",
+      "file": "marbella.sqlite.gz",
+      "size": 928608,
+      "sqlite_size": 1961984,
+      "sha256": "a396655fe63467e67aa62da25b0bf9b313a12be1c2d21be02f40a2547affabaa",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:28Z",
+      "bbox": [
+        -5.014667,
+        36.460007,
+        -4.730568,
+        36.554971
+      ],
+      "center": [
+        -4.916861,
+        36.503775
+      ],
+      "km": 686.5,
+      "segments": 8151,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 160478,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/marbella.sqlite.gz"
+    },
+    {
+      "id": "mataro",
+      "name": "Mataró",
+      "ine": "08121",
+      "region": "europe/spain/cataluna",
+      "file": "mataro.sqlite.gz",
+      "size": 327078,
+      "sqlite_size": 765952,
+      "sha256": "222bdd56d38e1e1c9267a97f860ec173d801fa4457710eea2ab825bf82664a8c",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:16Z",
+      "bbox": [
+        2.41554,
+        41.519216,
+        2.487352,
+        41.580519
+      ],
+      "center": [
+        2.437107,
+        41.543911
+      ],
+      "km": 194.4,
+      "segments": 2927,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 131370,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/mataro.sqlite.gz"
+    },
+    {
+      "id": "mostoles",
+      "name": "Móstoles",
+      "ine": "28092",
+      "region": "europe/spain/madrid",
+      "file": "mostoles.sqlite.gz",
+      "size": 346067,
+      "sqlite_size": 778240,
+      "sha256": "1cfbe9a3937feadc064b3efcb516415d81eb61a8f222920a11d13c80d55e9467",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:27Z",
+      "bbox": [
+        -3.945398,
+        40.285766,
+        -3.840944,
+        40.354061
+      ],
+      "center": [
+        -3.868173,
+        40.320104
+      ],
+      "km": 247.0,
+      "segments": 3068,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 214293,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/mostoles.sqlite.gz"
+    },
+    {
+      "id": "murcia",
+      "name": "Murcia",
+      "ine": "30030",
+      "region": "europe/spain/murcia",
+      "file": "murcia.sqlite.gz",
+      "size": 3363026,
+      "sqlite_size": 7548928,
+      "sha256": "43483a9787923d20124a621d4ea935c26f6bf8ba7c2989aee4f06a448909cbf5",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:33:07Z",
+      "bbox": [
+        -1.385548,
+        37.715872,
+        -0.85089,
+        38.117893
+      ],
+      "center": [
+        -1.127372,
+        37.981989
+      ],
+      "km": 2301.6,
+      "segments": 27300,
+      "districts": 36,
+      "neighbourhoods": 123,
+      "population_osm": 477631,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/murcia.sqlite.gz"
+    },
+    {
+      "id": "oviedo",
+      "name": "Oviedo",
+      "ine": "33044",
+      "region": "europe/spain/asturias",
+      "file": "oviedo.sqlite.gz",
+      "size": 830454,
+      "sqlite_size": 1798144,
+      "sha256": "44c76f8aa45c7e8a888557e4ad5aadfb2605cc560ca25968ade746cacc066cf8",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:30:53Z",
+      "bbox": [
+        -6.016936,
+        43.279144,
+        -5.742394,
+        43.427325
+      ],
+      "center": [
+        -5.847302,
+        43.361548
+      ],
+      "km": 480.7,
+      "segments": 5934,
+      "districts": 30,
+      "neighbourhoods": 29,
+      "population_osm": 223576,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/oviedo.sqlite.gz"
+    },
+    {
+      "id": "palma",
+      "name": "Palma",
+      "ine": "07040",
+      "region": "europe/spain/islas-baleares",
+      "file": "palma.sqlite.gz",
+      "size": 1359590,
+      "sqlite_size": 3014656,
+      "sha256": "816ac35b803d00114ef45b043a1708dcaec5904c475d0194d8c00962b34fd372",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:32:24Z",
+      "bbox": [
+        2.563847,
+        39.120728,
+        2.97986,
+        39.658262
+      ],
+      "center": [
+        2.660662,
+        39.575254
+      ],
+      "km": 1043.8,
+      "segments": 11297,
+      "districts": 5,
+      "neighbourhoods": 0,
+      "population_osm": 443196,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/palma.sqlite.gz"
+    },
+    {
+      "id": "pamplona",
+      "name": "Pamplona/Iruña",
+      "ine": "31201",
+      "region": "europe/spain/navarra",
+      "file": "pamplona.sqlite.gz",
+      "size": 561320,
+      "sqlite_size": 1249280,
+      "sha256": "388fdf39c07d9dfde66c4542646f9a262a394338e1deea9a858cec405b22a4d6",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:33:39Z",
+      "bbox": [
+        -1.695384,
+        42.788757,
+        -1.604494,
+        42.84244
+      ],
+      "center": [
+        -1.646476,
+        42.813247
+      ],
+      "km": 275.1,
+      "segments": 4550,
+      "districts": 0,
+      "neighbourhoods": 16,
+      "population_osm": 209676,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/pamplona.sqlite.gz"
+    },
+    {
+      "id": "parla",
+      "name": "Parla",
+      "ine": "28106",
+      "region": "europe/spain/madrid",
+      "file": "parla.sqlite.gz",
+      "size": 253779,
+      "sqlite_size": 610304,
+      "sha256": "718cd16179486e2461e3e427bf3988ebad73bd35ed4f6cb25f6bab81bd4735c5",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:28Z",
+      "bbox": [
+        -3.807424,
+        40.20124,
+        -3.733804,
+        40.256532
+      ],
+      "center": [
+        -3.767595,
+        40.236613
+      ],
+      "km": 157.7,
+      "segments": 2320,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 138012,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/parla.sqlite.gz"
+    },
+    {
+      "id": "reus",
+      "name": "Reus",
+      "ine": "43123",
+      "region": "europe/spain/cataluna",
+      "file": "reus.sqlite.gz",
+      "size": 566541,
+      "sqlite_size": 1249280,
+      "sha256": "d0f47ab710441911fec610a0a9caeda1adf4c6dde8a7e9cb4e1c2b19351ab8e3",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:18Z",
+      "bbox": [
+        1.057533,
+        41.102385,
+        1.191349,
+        41.190213
+      ],
+      "center": [
+        1.109759,
+        41.150802
+      ],
+      "km": 286.7,
+      "segments": 4769,
+      "districts": 0,
+      "neighbourhoods": 21,
+      "population_osm": 111911,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/reus.sqlite.gz"
+    },
+    {
+      "id": "rivas-vaciamadrid",
+      "name": "Rivas-Vaciamadrid",
+      "ine": "28123",
+      "region": "europe/spain/madrid",
+      "file": "rivas-vaciamadrid.sqlite.gz",
+      "size": 337077,
+      "sqlite_size": 765952,
+      "sha256": "ed36c118229099bbae981fcaa0e3e24659872841ca24b9345d3ff8c5ed77161f",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:29Z",
+      "bbox": [
+        -3.585074,
+        40.287117,
+        -3.470007,
+        40.411037
+      ],
+      "center": [
+        -3.530847,
+        40.356477
+      ],
+      "km": 229.1,
+      "segments": 2867,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 103243,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/rivas-vaciamadrid.sqlite.gz"
+    },
+    {
+      "id": "sabadell",
+      "name": "Sabadell",
+      "ine": "08187",
+      "region": "europe/spain/cataluna",
+      "file": "sabadell.sqlite.gz",
+      "size": 689062,
+      "sqlite_size": 1679360,
+      "sha256": "b2b45f6c278dc63dc528edbd9834fe64df046faafbca1f83bb8cf2cf79e07511",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:20Z",
+      "bbox": [
+        2.046895,
+        41.506572,
+        2.150163,
+        41.59055
+      ],
+      "center": [
+        2.101581,
+        41.548598
+      ],
+      "km": 367.2,
+      "segments": 5652,
+      "districts": 19,
+      "neighbourhoods": 40,
+      "population_osm": 224589,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/sabadell.sqlite.gz"
+    },
+    {
+      "id": "salamanca",
+      "name": "Salamanca",
+      "ine": "37274",
+      "region": "europe/spain/castilla-y-leon",
+      "file": "salamanca.sqlite.gz",
+      "size": 664603,
+      "sqlite_size": 1478656,
+      "sha256": "60e75cc29cb5b69b8bb1bc6727c5ec35a18ad265cbb4039c4fe578d4e8807220",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:32:56Z",
+      "bbox": [
+        -5.735802,
+        40.914628,
+        -5.622622,
+        40.993193
+      ],
+      "center": [
+        -5.668122,
+        40.968086
+      ],
+      "km": 296.1,
+      "segments": 5496,
+      "districts": 40,
+      "neighbourhoods": 0,
+      "population_osm": 145583,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/salamanca.sqlite.gz"
+    },
+    {
+      "id": "san-cristobal-de-la-laguna",
+      "name": "San Cristóbal de La Laguna",
+      "ine": "38023",
+      "region": "africa/canary-islands",
+      "file": "san-cristobal-de-la-laguna.sqlite.gz",
+      "size": 795250,
+      "sqlite_size": 1773568,
+      "sha256": "50acd9120a2af749636b2ac3931b87eaddccf0a8b0e76808925c6a794d602c43",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:31:25Z",
+      "bbox": [
+        -16.410995,
+        28.431809,
+        -16.267263,
+        28.579375
+      ],
+      "center": [
+        -16.309229,
+        28.476654
+      ],
+      "km": 606.0,
+      "segments": 7254,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 161927,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/san-cristobal-de-la-laguna.sqlite.gz"
+    },
+    {
+      "id": "santa-coloma-de-gramenet",
+      "name": "Santa Coloma de Gramenet",
+      "ine": "08245",
+      "region": "europe/spain/cataluna",
+      "file": "santa-coloma-de-gramenet.sqlite.gz",
+      "size": 154581,
+      "sqlite_size": 401408,
+      "sha256": "6fd83e3d94f57d4d55298e0ac521575d78fc28a0ab2c6b88110402817589e972",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:23Z",
+      "bbox": [
+        2.186994,
+        41.433675,
+        2.222361,
+        41.473305
+      ],
+      "center": [
+        2.210278,
+        41.452052
+      ],
+      "km": 76.6,
+      "segments": 1102,
+      "districts": 6,
+      "neighbourhoods": 17,
+      "population_osm": 123250,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/santa-coloma-de-gramenet.sqlite.gz"
+    },
+    {
+      "id": "santa-cruz-de-tenerife",
+      "name": "Santa Cruz de Tenerife",
+      "ine": "38038",
+      "region": "africa/canary-islands",
+      "file": "santa-cruz-de-tenerife.sqlite.gz",
+      "size": 936433,
+      "sqlite_size": 2121728,
+      "sha256": "8a2b4aeadb31a93889fba4499f41f28e82d9517f7618c51d8f9fb851d957fe12",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:31:20Z",
+      "bbox": [
+        -16.345829,
+        28.409731,
+        -16.119383,
+        28.605395
+      ],
+      "center": [
+        -16.277035,
+        28.457741
+      ],
+      "km": 558.7,
+      "segments": 7637,
+      "districts": 5,
+      "neighbourhoods": 1,
+      "population_osm": 211498,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/santa-cruz-de-tenerife.sqlite.gz"
+    },
+    {
+      "id": "santander",
+      "name": "Santander",
+      "ine": "39075",
+      "region": "europe/spain/cantabria",
+      "file": "santander.sqlite.gz",
+      "size": 852700,
+      "sqlite_size": 1830912,
+      "sha256": "dd96c330036919882cef08423563e2f95e13d9bd27d7c09560c386477e7dc893",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:31:15Z",
+      "bbox": [
+        -3.88903,
+        43.434424,
+        -3.763248,
+        43.494875
+      ],
+      "center": [
+        -3.825961,
+        43.463351
+      ],
+      "km": 386.6,
+      "segments": 7306,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 175082,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/santander.sqlite.gz"
+    },
+    {
+      "id": "sevilla",
+      "name": "Sevilla",
+      "ine": "41091",
+      "region": "europe/spain/andalucia",
+      "file": "sevilla.sqlite.gz",
+      "size": 1986757,
+      "sqlite_size": 4530176,
+      "sha256": "11c71837d23c7407ab98fa4be467ee6a3fe9e9621932f3a042e95eb4ef2fc24e",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:43Z",
+      "bbox": [
+        -6.032918,
+        37.300204,
+        -5.819157,
+        37.452958
+      ],
+      "center": [
+        -5.969747,
+        37.385684
+      ],
+      "km": 1107.7,
+      "segments": 16619,
+      "districts": 11,
+      "neighbourhoods": 103,
+      "population_osm": 688714,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/sevilla.sqlite.gz"
+    },
+    {
+      "id": "tarragona",
+      "name": "Tarragona",
+      "ine": "43148",
+      "region": "europe/spain/cataluna",
+      "file": "tarragona.sqlite.gz",
+      "size": 525030,
+      "sqlite_size": 1138688,
+      "sha256": "fdbba56744505850fce327060d355adafb1818b8e870530f6b0d5ff4da45d30f",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:24Z",
+      "bbox": [
+        1.187061,
+        41.078639,
+        1.3752,
+        41.16688
+      ],
+      "center": [
+        1.246709,
+        41.124184
+      ],
+      "km": 320.9,
+      "segments": 4398,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 143260,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/tarragona.sqlite.gz"
+    },
+    {
+      "id": "telde",
+      "name": "Telde",
+      "ine": "35026",
+      "region": "africa/canary-islands",
+      "file": "telde.sqlite.gz",
+      "size": 592525,
+      "sqlite_size": 1323008,
+      "sha256": "ad59f17746aa4c7dea27c956a73f803748f92e0b496c80dc0954eb14d6291364",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:31:27Z",
+      "bbox": [
+        -15.531949,
+        27.928341,
+        -15.358281,
+        28.038837
+      ],
+      "center": [
+        -15.407537,
+        27.995302
+      ],
+      "km": 483.9,
+      "segments": 5201,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 104933,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/telde.sqlite.gz"
+    },
+    {
+      "id": "terrassa",
+      "name": "Terrassa",
+      "ine": "08279",
+      "region": "europe/spain/cataluna",
+      "file": "terrassa.sqlite.gz",
+      "size": 801351,
+      "sqlite_size": 1871872,
+      "sha256": "460c66553bbec06ace64b8ac6e200376cbae3ab5881e3014a31e412485caf3a1",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:26Z",
+      "bbox": [
+        1.94361,
+        41.516298,
+        2.068819,
+        41.64883
+      ],
+      "center": [
+        2.022158,
+        41.562736
+      ],
+      "km": 445.8,
+      "segments": 6483,
+      "districts": 7,
+      "neighbourhoods": 41,
+      "population_osm": 232676,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/terrassa.sqlite.gz"
+    },
+    {
+      "id": "torrejon-de-ardoz",
+      "name": "Torrejón de Ardoz",
+      "ine": "28148",
+      "region": "europe/spain/madrid",
+      "file": "torrejon-de-ardoz.sqlite.gz",
+      "size": 329312,
+      "sqlite_size": 757760,
+      "sha256": "49fc8369e472bc3caef8e5d2e3e485641647d99f2efc2364eb212bda7997bbee",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:30Z",
+      "bbox": [
+        -3.498007,
+        40.430687,
+        -3.425233,
+        40.510945
+      ],
+      "center": [
+        -3.466365,
+        40.457427
+      ],
+      "km": 195.0,
+      "segments": 2961,
+      "districts": 0,
+      "neighbourhoods": 0,
+      "population_osm": 144211,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/torrejon-de-ardoz.sqlite.gz"
+    },
+    {
+      "id": "valencia",
+      "name": "València",
+      "ine": "46250",
+      "region": "europe/spain/valencia",
+      "file": "valencia.sqlite.gz",
+      "size": 1816333,
+      "sqlite_size": 4149248,
+      "sha256": "7ead9a2630bfd3f8d5d40d25e87571efdd1bcb8943332ecca703b67446b33da9",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:35:21Z",
+      "bbox": [
+        -0.432551,
+        39.27845,
+        -0.27252,
+        39.566609
+      ],
+      "center": [
+        -0.372155,
+        39.468789
+      ],
+      "km": 977.3,
+      "segments": 14412,
+      "districts": 19,
+      "neighbourhoods": 87,
+      "population_osm": 841558,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/valencia.sqlite.gz"
+    },
+    {
+      "id": "valladolid",
+      "name": "Valladolid",
+      "ine": "47186",
+      "region": "europe/spain/castilla-y-leon",
+      "file": "valladolid.sqlite.gz",
+      "size": 1033126,
+      "sqlite_size": 2240512,
+      "sha256": "4a97c90af916d2eb924f93d260bfe22bab9a9bd769ed246d80fade03037c27a9",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:32:47Z",
+      "bbox": [
+        -4.92818,
+        41.523128,
+        -4.630806,
+        41.815509
+      ],
+      "center": [
+        -4.73006,
+        41.641438
+      ],
+      "km": 625.3,
+      "segments": 8386,
+      "districts": 41,
+      "neighbourhoods": 0,
+      "population_osm": 301798,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/valladolid.sqlite.gz"
+    },
+    {
+      "id": "vitoria-gasteiz",
+      "name": "Vitoria-Gasteiz",
+      "ine": "01059",
+      "region": "europe/spain/pais-vasco",
+      "file": "vitoria-gasteiz.sqlite.gz",
+      "size": 833610,
+      "sqlite_size": 1785856,
+      "sha256": "8b05f8b434bb6bfa19527d409f14f3a815648bb00f46b2ff5316c2399bd24452",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:34:32Z",
+      "bbox": [
+        -2.853551,
+        42.764556,
+        -2.543758,
+        42.93671
+      ],
+      "center": [
+        -2.679729,
+        42.850238
+      ],
+      "km": 577.1,
+      "segments": 6550,
+      "districts": 61,
+      "neighbourhoods": 2,
+      "population_osm": 260402,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/vitoria-gasteiz.sqlite.gz"
+    },
+    {
+      "id": "zaragoza",
+      "name": "Zaragoza",
+      "ine": "50297",
+      "region": "europe/spain/aragon",
+      "file": "zaragoza.sqlite.gz",
+      "size": 2198765,
+      "sqlite_size": 4677632,
+      "sha256": "8471ef80fb166383731115928ec05cca7a01d6c3019376bcde7102401f2b3b21",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:31:08Z",
+      "bbox": [
+        -1.173729,
+        41.451662,
+        -0.680389,
+        41.931487
+      ],
+      "center": [
+        -0.888458,
+        41.650839
+      ],
+      "km": 1325.3,
+      "segments": 16676,
+      "districts": 16,
+      "neighbourhoods": 14,
+      "population_osm": 699007,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/zaragoza.sqlite.gz"
+    }
+  ]
+}
