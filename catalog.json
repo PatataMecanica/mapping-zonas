@@ -3,6 +3,35 @@
   "license": "Datos © OpenStreetMap contributors, ODbL 1.0",
   "cities": [
     {
+      "id": "a-coruna",
+      "name": "A Coruña",
+      "ine": "15030",
+      "region": "europe/spain/galicia",
+      "file": "a-coruna.sqlite.gz",
+      "size": 782013,
+      "sqlite_size": 1748992,
+      "sha256": "39369cfa81de229ba8c059eaaafe5da36152f4d13fe08618d87fd2c016cd416b",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:49:29Z",
+      "bbox": [
+        -8.469084,
+        43.30124,
+        -8.374377,
+        43.390016
+      ],
+      "center": [
+        -8.410381,
+        43.35185
+      ],
+      "km": 389.3,
+      "segments": 6226,
+      "districts": 5,
+      "neighbourhoods": 0,
+      "population_osm": 251277,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-32/a-coruna.sqlite.gz"
+    },
+    {
       "id": "albacete",
       "name": "Albacete",
       "ine": "02003",
@@ -1163,6 +1192,35 @@
       "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/murcia.sqlite.gz"
     },
     {
+      "id": "ourense",
+      "name": "Ourense",
+      "ine": "32054",
+      "region": "europe/spain/galicia",
+      "file": "ourense.sqlite.gz",
+      "size": 610188,
+      "sqlite_size": 1339392,
+      "sha256": "9e34dedfef959de7b9e21e34582c05b08e696cde17e5f48f66efab1f1ebaeb91",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:49:31Z",
+      "bbox": [
+        -8.003498,
+        42.289513,
+        -7.805945,
+        42.3983
+      ],
+      "center": [
+        -7.86306,
+        42.342093
+      ],
+      "km": 431.5,
+      "segments": 4830,
+      "districts": 18,
+      "neighbourhoods": 0,
+      "population_osm": 105609,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-32/ourense.sqlite.gz"
+    },
+    {
       "id": "oviedo",
       "name": "Oviedo",
       "ine": "33044",
@@ -1712,6 +1770,35 @@
       "neighbourhoods": 0,
       "population_osm": 301798,
       "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-29/valladolid.sqlite.gz"
+    },
+    {
+      "id": "vigo",
+      "name": "Vigo",
+      "ine": "36057",
+      "region": "europe/spain/galicia",
+      "file": "vigo.sqlite.gz",
+      "size": 1549110,
+      "sqlite_size": 3346432,
+      "sha256": "b9241d577cd38543bcf85522b21f73473b2619946911600cfac4255c65a01e8d",
+      "package_format": 2,
+      "osm_timestamp": "2026-12-04T21:21:30Z",
+      "generated_at": "2026-12-05T15:49:36Z",
+      "bbox": [
+        -8.918291,
+        42.132423,
+        -8.62703,
+        42.264704
+      ],
+      "center": [
+        -8.716207,
+        42.218858
+      ],
+      "km": 923.5,
+      "segments": 12285,
+      "districts": 20,
+      "neighbourhoods": 0,
+      "population_osm": 295735,
+      "url": "https://github.com/PatataMecanica/mapping-zonas/releases/download/datos-2026-12-05-32/vigo.sqlite.gz"
     },
     {
       "id": "vitoria-gasteiz",
